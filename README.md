@@ -20,6 +20,6 @@ https://raw.githubusercontent.com/SIP-Arts-Foundation-Inc/sip-email-media/main/F
 
 1. Run `scripts/publish.sh image.png alerts 2026-12-10-short-name`. It resizes to 1200px JPEG, commits, pushes and prints the URL.
 2. Insert `templates/hero-image.html` into the Brevo campaign HTML with that URL and alt text.
-3. End every campaign with `templates/footer.html`. Brevo fills in `{{ unsubscribe }}`.
+3. End every campaign with `templates/footer.html`. Brevo fills in `{{ unsubscribe }}`. The same footer is saved in Brevo as template #59, "SIP Standard Footer".
 
 Do not rename or delete files that have already been used in a sent email. That breaks the image in old emails.
